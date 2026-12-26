@@ -1,29 +1,25 @@
-# ai301-coursework
+# AI301: Contributing to Open Source with AI
 
-This is your one repository for the whole course. You create it in unit 1
-from the course template, and its link is the whole submission at every
-check-in; graders open the folder for that unit's work.
+My coursework from CodePath's AI301 course (Honors). Over the course I built four AI review checklists, used them to find and prepare a real open-source contribution, and submitted it to an Eclipse Foundation project.
 
-## What lives where
+**The contribution:** [eclipse-opensovd/classic-diagnostic-adapter, pull request #704](https://github.com/eclipse-opensovd/classic-diagnostic-adapter/pull/704). I added missing API documentation, revised it after maintainer feedback, signed the Eclipse Contributor Agreement, and ran all 25 tests locally before submitting. The pull request is in review.
 
-- `tools/`: your installed skill folders, one per unit in Beat 1. Unit 1
-  is `issue-select/`, unit 2 `repro-check/`, unit 3 `plan-check/`, unit 4
-  `pr-precheck/`. Upload the current files from your installed copy
-  (`~/.claude/skills/<skill>/`) when you submit.
-- `beat-1-sandbox/`: one folder per unit for units 1-4. Each holds that
-  unit's write-up (its links, a short reflection, and your account of the
-  eval iterations behind the run) and `eval-run.txt`, one complete eval
-  run written by the harness itself with `--save-run`. Unit 3's folder
-  also holds your `plan.md`.
-- `beat-2-contribution/`: `contribution-story.md` is Assignment 5, the
-  graded story of your real contribution, built across units 5-8 and
-  submitted once. A second contribution is welcome and never graded: copy
-  `extra-round-template.md` to `contribution-story-2.md`.
-- `beat-3-portfolio/`: `toolkit-portfolio.md` is Assignment 6, the unit-9
-  toolkit portfolio. It is the skeleton you fill in unit 9; until then it
-  waits.
+## What's here
 
-In units 1-4 everything you upload goes to two places: `tools/` for that
-unit's skill folder, and `beat-1-sandbox/unit-N/` for its write-up and
-eval run. Beats 2 and 3 are one file each, and you submit the same repo
-link every unit.
+| Folder | What it holds |
+|---|---|
+| [`tools/`](tools) | Four Claude Code skills I wrote. Each one checks one step of a contribution before anything goes public. |
+| [`beat-1-sandbox/`](beat-1-sandbox) | Practice runs: picking an issue, reproducing the problem, planning the fix, and drafting the pull request, each with a saved test run of the matching skill. |
+| [`beat-2-contribution/`](beat-2-contribution/contribution-story.md) | The full story of the real contribution, from choosing the issue to responding to review. |
+| [`beat-3-portfolio/`](beat-3-portfolio) | Final portfolio: a technical write-up and a summary of the toolkit. |
+
+## The four checklists
+
+1. **issue-select**: finds good first issues and grades them before I commit time to one.
+2. **repro-check**: checks that I actually reproduced the problem before claiming the issue.
+3. **plan-check**: reviews my plan for the fix before I write any code.
+4. **pr-precheck**: reviews the finished pull request against the plan and the issue before I submit it.
+
+## How I worked
+
+I used Claude and Claude Code to do the work, and these checklists to keep a human check at every step. Nothing was posted publicly until I had checked it against the matching checklist and tested it myself.
